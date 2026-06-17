@@ -1,0 +1,21 @@
+# Virtual Environment
+venv/
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Uploaded PDFs
+data/uploads/*
+
+# FAISS files (later)
+*.index
+*.faiss
+
+# OS files
+.DS_Store
+Thumbs.db
